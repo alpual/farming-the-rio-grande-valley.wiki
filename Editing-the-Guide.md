@@ -71,11 +71,11 @@ If you are still having trouble getting the formatting right, search the web for
 
 ### Having trouble with GitHub?
 
-Go ahead and [submit an issue](#) and we'll try to help you out there.
+Check our [Issues](https://github.com/alpual/farming-the-rio-grande-valley/issues), and if you don't find a resolution, submit a new issue and we'll try to help you out there.
 
 ### Having trouble with Git?
 
-We feel you. It's a super powerful tool, but it can be confusing. GitHub provides a desktop app that makes life easier. Search engines are also your friend here. If you are still stuck, submit an issue and we'll try to help you out.
+We feel you. It's a super powerful tool, but it can be confusing. GitHub provides a desktop app that makes life easier. Search engines are also your friend here. If you are still stuck, check our [issues](https://github.com/alpual/farming-the-rio-grande-valley/issues). If you don't find a solution, submit a new issue and we'll try to help you out.
 
 ### Did you find these instructions confusing?
 
