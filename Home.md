@@ -6,5 +6,5 @@ We know that there is deep knowledge spread across our community, and so we chos
 
 ## Contents
 
-* [Editing the guide](/editing-the-guide)
-* [Style Guide](/style-guide)
+* [Editing the guide](/alpual/farming-the-rio-grande-valley/wiki/Editing-the-Guide)
+* [Style Guide](/alpual/farming-the-rio-grande-valley/wiki/Style-Guide)
