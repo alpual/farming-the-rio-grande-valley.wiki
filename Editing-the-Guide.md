@@ -17,7 +17,7 @@ Edits should either provide information about a new resource, provide more infor
 
 ## Style guide
 
-Submissions should adhere to our [style guide](#) to make sure the language and formatting is consistent with the rest of the guide. If you are having trouble with formatting, see [Troubleshooting](#troubleshooting) below.
+Submissions should adhere to our [style guide](/alpual/farming-the-rio-grande-valley/wiki/Style-Guide) to make sure the language and formatting is consistent with the rest of the guide. If you are having trouble with formatting, see [Troubleshooting](#troubleshooting) below.
 
 ## Making an edit
 
